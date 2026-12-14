@@ -1,0 +1,36 @@
+:root {
+    --donkerblauw: #101c2e;
+    --turquoise: #00c9c8;
+    --wit: #ffffff;
+
+    --bs-body-font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.navbar-kleur {
+    background-color: var(--donkerblauw);
+}
+
+.navbar-logo {
+    color: var(--turquoise);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+.navbar-kleur .nav-link {
+    color: var(--wit);
+}
+
+.navbar-kleur .nav-link:hover {
+    color: var(--turquoise);
+}
+
+.navbar-kleur .nav-link.active {
+    color: var(--wit);
+    border-bottom: 2px solid var(--turquoise);
+}
+
+.navbar-kleur .nav-link.active:hover {
+    color: var(--turquoise);
+}
