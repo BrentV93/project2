@@ -1,18 +1,63 @@
 :root {
     --donkerblauw: #101c2e;
+    --donkerblauw-licht: #284e6b;
     --turquoise: #00c9c8;
     --wit: #ffffff;
+    --donkerturqoise: #018A8E;
 
-    --bs-body-font-family: 'Plus Jakarta Sans', sans-serif;
+    --bs-body-font-family: 'Google Sans', sans-serif;
 }
 
-.navbar-kleur {
+
+/* -------------------- Achtergrondkleuren -------------------- */
+
+.bg-donkerblauw {
     background-color: var(--donkerblauw);
 }
 
-.navbar-logo {
+.bg-turquoise {
+    background-color: var(--turquoise);
+}
+
+.bg-donkerturquoise {
+    background-color: var(--donkerturquoise);
+}
+
+.bg-gradient-blauw {
+    background: linear-gradient(120deg,
+            var(--donkerblauw) 0%,
+            var(--donkerblauw-licht) 100%);
+}
+
+
+/* -------------------- Tekstkleuren -------------------- */
+
+.text-donkerblauw {
+    color: var(--donkerblauw);
+}
+
+.text-turquoise {
     color: var(--turquoise);
 }
+
+.text-wit {
+    color: var(--wit);
+}
+
+/* -------------------- Knoppen -------------------- */
+
+.btn-turquoise {
+    --bs-btn-color: var(--wit);
+    --bs-btn-bg: var(--turquoise);
+    --bs-btn-border-color: var(--turquoise);
+
+    --bs-btn-hover-color: var(--wit);
+    --bs-btn-hover-bg: #018a8e;
+    --bs-btn-hover-border-color: var(--donkerturquoise);
+}
+
+
+/* -------------------- Navigatiebalk -------------------- */
 
 .navbar-brand {
     font-size: 1.5rem;
@@ -33,4 +78,38 @@
 
 .navbar-kleur .nav-link.active:hover {
     color: var(--turquoise);
+}
+
+/* -------------------- Spacing -------------------- */
+
+.text-spacing {
+    letter-spacing: 0.2rem;
+}
+
+/* -------------------- Homepage -------------------- */
+
+@media(min-width: 992px) {
+    .breedte-70 {
+        width: 70% !important;
+    }
+}
+
+
+.welkom-lijntje {
+    border-bottom: var(--turquoise) solid 3px;
+    width: 50px;
+}
+
+.hero-vorm {
+    width: 100%;
+    left: -20px;
+    bottom: -30px;
+}
+
+.hero-streepjes {
+    width: 100%;
+    bottom: 250px;
+    left: -150px;
+    color: var(--donkerturqoise);
+    rotate: -10deg;
 }
