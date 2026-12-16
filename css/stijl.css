@@ -3,7 +3,8 @@
     --donkerblauw-licht: #284e6b;
     --turquoise: #00c9c8;
     --wit: #ffffff;
-    --donkerturqoise: #018A8E;
+    --donkerturquoise: #018A8E;
+    --zeerdonkerblauw: #0e1928;
 
     --bs-body-font-family: 'Google Sans', sans-serif;
 }
@@ -29,6 +30,10 @@
             var(--donkerblauw-licht) 100%);
 }
 
+.bg-zeerdonkerblauw {
+    background-color: var(--zeerdonkerblauw);
+}
+
 
 /* -------------------- Tekstkleuren -------------------- */
 
@@ -42,6 +47,10 @@
 
 .text-wit {
     color: var(--wit);
+}
+
+.text-donkerturquoise {
+    color: var(--donkerturquoise);
 }
 
 /* -------------------- Knoppen -------------------- */
@@ -80,6 +89,52 @@
     color: var(--turquoise);
 }
 
+/* -------------------- Footer -------------------- */
+
+.footer-brand {
+    font-size: 1.5rem;
+}
+
+.footer-kleur .nav-link {
+    color: var(--wit);
+}
+
+.footer-kleur .nav-link:hover {
+    color: var(--turquoise);
+}
+
+.footer-kleur .nav-link.active {
+    color: var(--wit);
+    border-bottom: 2px solid var(--turquoise);
+}
+
+.footer-kleur .nav-link.active:hover {
+    color: var(--turquoise);
+}
+
+
+.footer-lijntje {
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.6);
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 992px) {
+    .footer-lijntje {
+        width: 1px;
+        height: 60px;
+        margin: 0;
+    }
+}
+
+.footer-container {
+    padding-left: 3%;
+    padding-right: 3%;
+}
+
 /* -------------------- Spacing -------------------- */
 
 .text-spacing {
@@ -110,6 +165,19 @@
     width: 100%;
     bottom: 250px;
     left: -150px;
-    color: var(--donkerturqoise);
+    color: var(--donkerturquoise);
     rotate: -10deg;
+}
+
+.card-pijltje {
+    width: 40px;
+    height: 40px;
+    background-color: #d0f7f5;
+    color: var(--donkerturquoise);
+    text-decoration: none;
+}
+
+.card-pijltje:hover {
+    background-color: var(--turquoise);
+    color: var(--wit);
 }
