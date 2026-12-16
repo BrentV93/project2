@@ -210,3 +210,25 @@
     color: var(--turquoise);
     rotate: 100deg;
 }
+
+@media (min-width: 1920px) {
+    .cv-hoogte {
+        width: 100%;
+        max-width: 700px;
+        margin-inline: auto;
+    }
+}
+
+.cv-icon {
+    width: 55px;
+    height: 55px;
+    background-color: #d0f7f5;
+    color: var(--donkerturquoise);
+    text-decoration: none;
+}
+
+@media (min-width: 992px) {
+    .cv-scheiding {
+        border-left: 1px solid #dee2e6;
+    }
+}
