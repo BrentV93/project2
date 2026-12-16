@@ -9,6 +9,19 @@
     --bs-body-font-family: 'Google Sans', sans-serif;
 }
 
+/* -------------------- Grotere schermen -------------------- */
+
+@media (min-width: 1600px) {
+    .container {
+        max-width: 1500px;
+    }
+}
+
+@media (min-width: 1920px) {
+    .container {
+        max-width: 70%;
+    }
+}
 
 /* -------------------- Achtergrondkleuren -------------------- */
 
@@ -149,6 +162,12 @@
     }
 }
 
+@media (min-width: 1920px) {
+    .hero-row {
+        align-items: center;
+    }
+}
+
 
 .welkom-lijntje {
     border-bottom: var(--turquoise) solid 3px;
@@ -163,8 +182,8 @@
 
 .hero-streepjes {
     width: 100%;
-    bottom: 250px;
-    left: -150px;
+    bottom: 55%;
+    left: -30%;
     color: var(--donkerturquoise);
     rotate: -10deg;
 }
@@ -180,4 +199,14 @@
 .card-pijltje:hover {
     background-color: var(--turquoise);
     color: var(--wit);
+}
+
+/* -------------------- CV -------------------- */
+
+.cv-streepjes {
+    width: 100%;
+    bottom: 70%;
+    left: 20%;
+    color: var(--turquoise);
+    rotate: 100deg;
 }
