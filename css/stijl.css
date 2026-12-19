@@ -78,6 +78,16 @@
     --bs-btn-hover-border-color: var(--donkerturquoise);
 }
 
+.btn-wit {
+    --bs-btn-color: var(--donkerturquoise);
+    --bs-btn-bg: var(--wit);
+    --bs-btn-border-color: var(--wit);
+
+    --bs-btn-hover-color: var(--wit);
+    --bs-btn-hover-bg: var(--turquoise);
+    --bs-btn-hover-border-color: var(--turquoise);
+}
+
 
 /* -------------------- Navigatiebalk -------------------- */
 
@@ -170,8 +180,8 @@
 
 
 .welkom-lijntje {
-    border-bottom: var(--turquoise) solid 3px;
-    width: 50px;
+    border-bottom: var(--turquoise) solid 5px;
+    width: 70px;
 }
 
 .hero-vorm {
@@ -231,4 +241,86 @@
     .cv-scheiding {
         border-left: 1px solid #dee2e6;
     }
+}
+
+
+@media (min-width: 992px) {
+    .cv-achtergrond {
+        background-image: url(../img/cv-achtergrond.png);
+        background-size: 100% auto;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+}
+
+#skillsCarousel .carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--turquoise);
+}
+
+@media (max-width: 767.98px) {
+    #skillsCarousel .carousel-inner {
+        min-height: 300px;
+    }
+}
+
+.carousel-lijntje {
+    border-bottom: var(--turquoise) solid 5px;
+    width: 70px;
+}
+
+.taal-card {
+    transform: none;
+    aspect-ratio: 1 / 1;
+    max-width: 300px;
+    background-image: url(../img/taal-achtergrond.png);
+    background-size: 100% auto;
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.cv-skills {
+        border-left: none;
+    }
+
+@media (min-width: 1200px) {
+    .cv-skills {
+        border-left: 1px solid #dee2e6;
+    }
+}
+
+.bg-contact {
+    background-color: var(--donkerturquoise);
+    background-image: url(../img/cv-contact-achtergrond.png);
+    background-size: 200% auto;
+    background-position: right bottom;
+    background-repeat: no-repeat;
+}
+
+@media (min-width: 768px) {
+    .bg-contact {
+        background-size: 100% auto;
+    }
+}
+
+@media (min-width: 1032px) {
+    .bg-contact {
+    background-color: var(--donkerturquoise);
+    background-image: url(../img/cv-contact-achtergrond.png);
+    background-size: 80% auto;
+    background-position: right bottom;
+    background-repeat: no-repeat;
+}
+}
+
+@media (min-width: 1200px) {
+    .bg-contact {
+    background-color: var(--donkerturquoise);
+    background-image: url(../img/cv-contact-achtergrond.png);
+    background-size: 70% auto;
+    background-position: right bottom;
+    background-repeat: no-repeat;
+}
 }
