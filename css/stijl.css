@@ -324,3 +324,37 @@
     background-repeat: no-repeat;
 }
 }
+
+/* -------------------- Hobby -------------------- */
+
+.bg-hobby {
+    background-image: url(../img/hobby-achtergrond.png);
+    background-size: 125% auto;
+    background-position: right top 55px;
+    background-repeat: no-repeat;
+}
+
+@media (min-width: 1600px) {
+    .bg-hobby {
+        background-size: 110% auto;
+        background-position: right top;;
+    }
+}
+
+.hobby-carousel-img {
+    height: 450px;
+    object-fit: cover;
+    object-position: center 65%;
+}
+
+@media (min-width: 768px) {
+    .hobby-carousel-img {
+        height: 350px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hobby-carousel-img {
+        height: 600px;
+    }
+}
