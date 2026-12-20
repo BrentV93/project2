@@ -163,6 +163,7 @@
 .text-spacing {
     letter-spacing: 0.2rem;
 }
+
 .text-nospacing {
     letter-spacing: -0.2rem;
 }
@@ -267,7 +268,7 @@
     background-color: var(--turquoise);
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 768px) {
     #skillsCarousel .carousel-inner {
         min-height: 300px;
     }
@@ -354,8 +355,8 @@
 @media (min-width: 1200px) {
     .bg-hobby {
         background-image: url(../img/hobby-achtergrond.png);
-        background-size: 160% auto;
-        background-position: right center;
+        background-size: 165% auto;
+        background-position: right 5% bottom -25px;
         background-repeat: no-repeat;
     }
 }
@@ -363,14 +364,14 @@
 @media (min-width: 1400px) {
     .bg-hobby {
         background-size: 150% auto;
-        background-position: right top;
+        background-position: right -5% bottom -50px;
     }
 }
 
 @media (min-width: 1600px) {
     .bg-hobby {
-        background-size: 110% auto;
-        background-position: right top;
+        background-size: 130% auto;
+        background-position: right -5% bottom -65px;
     }
 }
 
@@ -388,7 +389,7 @@
 
 @media (min-width: 1200px) {
     .hobby-carousel-img {
-        height: 660px;
+        height: 600px;
     }
 }
 
@@ -444,7 +445,7 @@
     z-index: 1;
 }
 
-@media (max-width: 767.98px) {
+@media (max-width: 768px) {
     #hobbyCarousel .carousel-caption {
         bottom: -10px;
     }
@@ -458,5 +459,31 @@
 @media (min-width: 768px) {
     .carousel-tekst {
         font-size: 1rem;
+    }
+}
+
+@media (min-width: 1400px) {
+    .hobby-card {
+        aspect-ratio: 1 / 1;
+        max-width: 100%;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    .bg-onderaan-hobby {
+        background-image:
+            url("../img/hobby-linksboven.png"),
+            url("../img/hobby-rechtsonder.png");
+
+        background-position:
+            left top,
+            right bottom;
+
+        background-size:
+            50% auto,
+            50% auto;
+
+        background-repeat: no-repeat;
     }
 }
