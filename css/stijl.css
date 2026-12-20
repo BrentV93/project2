@@ -163,6 +163,9 @@
 .text-spacing {
     letter-spacing: 0.2rem;
 }
+.text-nospacing {
+    letter-spacing: -0.2rem;
+}
 
 /* -------------------- Homepage -------------------- */
 
@@ -449,4 +452,11 @@
 
 .carousel-tekst {
     font-size: 0.875rem;
+}
+
+
+@media (min-width: 768px) {
+    .carousel-tekst {
+        font-size: 1rem;
+    }
 }
