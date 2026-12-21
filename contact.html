@@ -53,7 +53,7 @@
     </header>
 
     <main>
-        <section>
+        <section class="bg-contact-rb">
             <div class="container">
                 <div class="row">
                     <div class="col-lg-8 col-xl-5">
@@ -62,7 +62,8 @@
                             <p class="text-uppercase fs-6 fw-bold text-spacing mb-0">Contact</p>
                             <span class="welkom-lijntje rounded mb-3 mb-lg-0"></span>
                         </div>
-                        <h1 class="display-3 fw-bolder mt-2 lh-1">Laten we<br> samen in contact komen.</h1>
+                        <h1 class="display-3 fw-bolder mt-2 lh-1">Laten we<br> samen in <span
+                                class="contact-verf">contact</span> komen.</h1>
                         <p class="fs-5 lh-sm mt-4 text-secondary">Achter dit portfolio zit iemand die graag bijleert,
                             ideeën uitwisselt en nieuwe mensen leert kennen. In programmeren kom ik al genoeg
                             uitdagingen tegen, dus contact opnemen hoeft er geen te zijn. Heb je een vraag, een leuk
@@ -73,7 +74,127 @@
         </section>
 
         <section>
+            <div class="container">
+                <div class="row g-4 mb-4">
+                    <div class="col-12 col-lg-6 col-xl-4">
+                        <div class="card rounded-4 shadow-sm h-100">
+                            <div class="card-body d-flex flex-column justify-content-center">
+                                <div class="d-flex flex-column">
+                                    <div class="d-flex gap-2 align-items-center mb-3 border-bottom border-secondary-subtle pb-3">
+                                        <i
+                                            class="bi bi-person fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <div>
+                                            <h2 class="h5 fw-bold mb-0">Brent Verheyden</h2>
+                                            <p class="fs-6 mb-0 text-secondary">Student Graduaat programmeren</p>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center mb-3 border-bottom border-secondary-subtle pb-3">
+                                        <i
+                                            class="bi bi-geo-alt fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <p class="fs-6 mb-0">Thuis in de <span class="fw-bold fst-italic">Kempen</span>
+                                        </p>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center mb-3 border-bottom border-secondary-subtle pb-3">
+                                        <i
+                                            class="bi bi-facebook fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <a class="text-decoration-none" href="https://www.facebook.com/BrentV93/"
+                                            target="_blank">Find me on Facebook</a>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center mb-3 border-bottom border-secondary-subtle pb-3">
+                                        <i
+                                            class="bi bi-linkedin fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <a class="text-decoration-none"
+                                            href="https://www.linkedin.com/in/brent-verheyden-b7963517b/"
+                                            target="_blank">Let's connect on LinkedIn</a>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center mb-3 border-bottom border-secondary-subtle pb-3">
+                                        <i
+                                            class="bi bi-discord fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <a class="text-decoration-none"
+                                            href="https://discord.com/users/1551260513160142991" target="_blank">Ping me
+                                            on Discord</a>
+                                    </div>
+                                    <div class="d-flex gap-2 align-items-center">
+                                        <i
+                                            class="bi bi-github fs-2 rounded-circle d-flex cv-icon align-items-center justify-content-center"></i>
+                                        <a class="text-decoration-none"
+                                            href="https://github.com/BrentV93" target="_blank">See what I'm building</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6 col-xl-8">
+                        <div class="card rounded-4 shadow-sm">
+                            <div class="card-body p-3 p-md-4">
+                                <div class="row mb-4">
+                                    <div class="d-flex flex-column">
+                                        <h3 class="h2 fw-bold mt-3">Stuur me een bericht</h3>
+                                        <span class="welkom-lijntje rounded mt-2 d-none d-md-block"></span>
+                                    </div>
+                                </div>
+                                <form action="https://tm-statweb.be/forms.php" method="post">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6">
+                                            <div class="mb-3">
+                                                <label for="naam" class="form-label fw-bold">Naam en
+                                                    voornaam<span class="text-danger"> *</span></label>
+                                                <input type="text" class="form-control" id="naam"
+                                                    placeholder="bv. Brent Verheyden" required>
+                                            </div>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <div class="mb-3">
+                                                <label for="email" class="form-label fw-bold">E-mailadres<span
+                                                        class="text-danger">
+                                                        *</span></label>
+                                                <input type="email" class="form-control" id="email"
+                                                    placeholder="jouw@email.be" required>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <label for="skills" class="form-label fw-bold">Interesse in
+                                                skills<span class="text-danger"> *</span></label>
+                                            <select class="form-select mb-3" id="skills" name="skills" required>
+                                                <option value="" selected disabled>Kies een skill of onderwerp</option>
+                                                <option value="html">HTML</option>
+                                                <option value="css">CSS</option>
+                                                <option value="bootstrap">Bootstrap</option>
+                                                <option value="csharp">C#</option>
+                                                <option value="sql">SQL</option>
+                                                <option value="andere">Andere</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-12">
+                                            <div class="mb-4">
+                                                <label for="vraag" class="form-label fw-bold">Vraag<span
+                                                        class="text-danger"> *</span></label>
+                                                <textarea class="form-control" id="vraag" rows="5"
+                                                    placeholder="Stel hier je vraag..." required></textarea>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center gap-3">
+                                        <button type="submit" class="btn btn-primary px-4 py-3 fw-bold">
+                                            <i class="bi bi-send me-2"></i>
+                                            Bericht versturen
+                                            <i class="bi bi-arrow-right ms-2"></i>
+                                        </button>
 
+                                        <span class="text-secondary small">
+                                            * Verplichte velden
+                                        </span>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 

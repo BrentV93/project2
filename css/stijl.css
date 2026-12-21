@@ -487,3 +487,42 @@
         background-repeat: no-repeat;
     }
 }
+
+/* -------------------- CV -------------------- */
+.contact-verf {
+    position: relative;
+    display: inline-block;
+}
+
+.contact-verf::before {
+    content: "";
+    position: absolute;
+    width: 140%;
+    height: 160%;
+    top: -30%;
+    left: -12%;
+    background-image: url("../img/verfstreep-contact.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    opacity: 0.35;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@media (min-width: 1400px) {
+    .bg-contact-rb {
+        background-image: url(../img/contact-rechtsboven.png);
+        background-position: top 40% right -200px;
+        background-size: 60% auto;
+        background-repeat: no-repeat;
+    }
+}
+
+@media (min-width: 1600px) {
+    .bg-contact-rb {
+        background-image: url(../img/contact-rechtsboven.png);
+        background-position: top 50% right 100px;
+        background-size: 40% auto;
+        background-repeat: no-repeat;
+    }
+}
