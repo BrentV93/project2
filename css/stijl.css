@@ -188,18 +188,35 @@
     width: 70px;
 }
 
+.hero-afbeelding {
+    position: relative;
+}
+
 .hero-vorm {
-    width: 100%;
-    left: -20px;
-    bottom: -30px;
+    width: 135%;
+    max-width: none;
+    top: 58%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+@media (max-width: 767.98px) {
+    .hero-vorm {
+        width: 120%;
+        left: 50%;
+        top: 50%;
+    }
+}
+
+.hero-section {
+    overflow-x: clip;
 }
 
 .hero-streepjes {
     width: 100%;
-    bottom: 55%;
+    bottom: 60%;
     left: -30%;
     color: var(--donkerturquoise);
-    rotate: -10deg;
 }
 
 .card-pijltje {
@@ -214,6 +231,71 @@
     background-color: var(--turquoise);
     color: var(--wit);
 }
+
+.index-titel {
+    position: relative;
+    z-index: 2;
+}
+
+.index-verf {
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+    white-space: nowrap;
+}
+
+.index-verf::before {
+    content: "";
+    position: absolute;
+    width: 140%;
+    height: 140%;
+    top: -28%;
+    left: -20%;
+    background-image: url("../img/index-naam.png");
+    background-size: 125% 110%;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.index-kaarten {
+    position: relative;
+    isolation: isolate;
+}
+
+@media (min-width: 1600px) {
+
+    .index-kaarten::before,
+    .index-kaarten::after {
+        content: "";
+        position: absolute;
+        background-repeat: no-repeat;
+        background-size: contain;
+        pointer-events: none;
+        z-index: -1;
+    }
+
+    .index-kaarten::before {
+        background-image: url("../img/index-linksonder.png");
+        width: 40%;
+        height: 110%;
+        left: 5%;
+        bottom: 5%;
+        background-position: left center;
+    }
+
+    .index-kaarten::after {
+        background-image: url("../img/index-rechtsonder.png");
+        width: 40%;
+        height: 100%;
+        right: 0;
+        bottom: 0;
+        background-position: right center;
+    }
+}
+
+
 
 /* -------------------- CV -------------------- */
 
