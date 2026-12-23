@@ -81,9 +81,7 @@ try {
     // Verzenden
     $mail->send();
 
-    header("Location: contact.html?status=succes#contactformulier");
-    exit;
-
+    http_response_code(200);
     echo 'Bedankt! Je bericht werd verzonden.';
 
 } catch (Exception $e) {
